@@ -46,3 +46,31 @@ git clone https://github.com/PoeticPioneer-eng/FPSfloat.git
 cd FPSfloat
 # 构建 Release 包
 ./gradlew assembleRelease
+
+使用说明
+ 
+1. 从 Releases 下载编译好的 APK 安装
+​
+2. 首次打开，按提示授予悬浮窗权限，选择采集模式
+​
+3. 在悬浮设置页调整悬浮窗样式、指标顺序
+​
+4. 开启录制，可通过悬浮球或悬浮面板 REC 按钮启停录制
+​
+5. 在记录页面查看、回放历史录制数据
+ 
+开源致谢
+ 
+- Jetpack Compose：UI 框架
+​
+- 安卓系统 API：性能数据采集
+​
+- 相关开源 Android 工具库
+ 
+开源协议
+ 
+MIT License
+ 
+提示
+ 
+本项目仅供学习交流，性能采集数据仅供参考，不做专业测试仪器用途。
