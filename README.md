@@ -1,4 +1,3 @@
-
 # FPSfloat
 FPSfloat（帧率悬浮）｜Android 性能悬浮监控工具
 
@@ -45,6 +44,7 @@ FPSfloat（帧率悬浮）｜Android 性能悬浮监控工具
 # 克隆仓库
 git clone https://github.com/PoeticPioneer-eng/FPSfloat.git
 cd FPSfloat
+
 # 构建 Release 包
 ./gradlew assembleRelease
 
