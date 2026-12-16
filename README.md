@@ -48,7 +48,7 @@ cd FPSfloat
 ./gradlew assembleRelease
 
 
-## 使用说明
+使用说明
  
 1. 从 Releases 下载编译好的 APK 安装
 ​
@@ -60,7 +60,7 @@ cd FPSfloat
 ​
 5. 在记录页面查看、回放历史录制数据
  
-## 开源致谢
+开源致谢
  
 - Jetpack Compose：UI 框架
 ​
@@ -68,7 +68,7 @@ cd FPSfloat
 ​
 - 相关开源 Android 工具库
  
-## 开源协议
+开源协议
  
 MIT License
  
