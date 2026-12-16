@@ -39,14 +39,13 @@ FPSfloat（帧率悬浮）｜Android 性能悬浮监控工具
 
 ## 编译构建
 环境要求：Android Studio，JDK，对应 Android SDK
-```bash
-
-#＃克隆仓库
+~~~bash
+# 克隆仓库
 git clone https://github.com/PoeticPioneer-eng/FPSfloat.git
 cd FPSfloat
-
-#＃构建 Release 包
+# 构建 Release 包
 ./gradlew assembleRelease
+~~~
 
 ## 使用说明
 1. 从 Releases 下载编译好的 APK 安装
